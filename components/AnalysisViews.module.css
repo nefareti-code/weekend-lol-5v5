@@ -1,0 +1,242 @@
+.view {
+  margin-top: 24px;
+}
+.viewTitle {
+  font: 600 32px "Barlow Condensed";
+  margin: 12px 0;
+}
+.panel,
+.player {
+  border: 1px solid #293747;
+  border-radius: 8px;
+  background: #101b28;
+  padding: 20px;
+  margin-top: 12px;
+}
+.panelHeading,
+.panelTitle,
+.playerLine,
+.meta,
+.dialogHeader,
+.historyRow,
+.synergy,
+.metrics,
+.advice,
+.faces,
+.duoFaces,
+.matchLength {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.panelHeading,
+.dialogHeader,
+.historyRow {
+  justify-content: space-between;
+}
+.panelTitle svg,
+.gold {
+  color: #d3b478;
+}
+.panel h3,
+.player h3 {
+  font-weight: 600;
+}
+.panel table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+.panel th,
+.panel td {
+  padding: 9px;
+  border-bottom: 1px solid #293747;
+}
+.panel th,
+.hint,
+.caption,
+.time,
+.playerName span,
+.metrics,
+.synergy small {
+  font-size: 12px;
+  color: #a6b8c8;
+}
+.select,
+.more,
+.close {
+  padding: 7px;
+  background: #152536;
+  border: 1px solid #304556;
+  border-radius: 5px;
+}
+.portrait,
+.initial {
+  width: 36px;
+  height: 36px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+.panel td img {
+  display: inline-block;
+  margin-right: 8px;
+}
+.synergies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+.synergy,
+.historyRow {
+  padding: 12px;
+  background: #142131;
+  border-radius: 6px;
+}
+.synergy small,
+.synergy strong,
+.kda small {
+  display: block;
+}
+.historyRow {
+  width: 100%;
+  margin: 5px 0;
+}
+.historyRow:hover {
+  background: #1b3042;
+}
+.day {
+  color: #a7bac9;
+  margin-top: 16px;
+  text-transform: capitalize;
+}
+.win,
+.loss {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #70dfb8;
+}
+.loss {
+  color: #f18a95;
+}
+.dialog {
+  margin: auto;
+  max-height: 90dvh;
+  width: min(620px, 96vw);
+  padding: 24px;
+  background: #0d1724;
+  color: #eef4fc;
+  border: 1px solid #364857;
+  border-radius: 10px;
+}
+.dialog::backdrop {
+  background: #020811cf;
+}
+.kda {
+  margin-left: auto;
+  text-align: right;
+}
+.metrics {
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.metrics span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.advice {
+  background: #122e33;
+  padding: 10px;
+  color: #addfd9;
+  font-size: 13px;
+}
+.advice svg {
+  flex: none;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.panel {
+  overflow: auto;
+}
+.more {
+  margin-top: 10px;
+}
+.panelHeading {
+  flex-wrap: wrap;
+}
+@media (max-width: 600px) {
+  .panel,
+  .dialog,
+  .player {
+    padding: 12px;
+  }
+  .faces {
+    gap: 2px;
+  }
+  .faces img {
+    width: 20px;
+    height: 20px;
+  }
+  .historyRow {
+    gap: 4px;
+  }
+  .metrics {
+    gap: 6px;
+  }
+  .panel td,
+  .panel th {
+    padding: 5px;
+  }
+}
+.rate {
+  min-width: 55px;
+  display: grid;
+  gap: 3px;
+}
+.rate small {
+  font-size: 10px;
+  color: #92a7b9;
+}
+.track {
+  height: 3px;
+  background: #28394c;
+  border-radius: 4px;
+}
+.track i {
+  display: block;
+  height: 100%;
+  background: #67d8c6;
+}
+.synergy > .rate {
+  margin-left: auto;
+}
+.pick,
+.exotic {
+  padding: 3px 7px;
+  font-size: 12px;
+  border-radius: 4px;
+  background: #153839;
+  color: #95ded0;
+}
+.exotic {
+  background: #332a42;
+  color: #d4aced;
+}
+.tableWrap {
+  overflow-x: auto;
+}
+.champ {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.table {
+  font-size: 13px;
+}

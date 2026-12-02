@@ -1,0 +1,451 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  color-scheme: dark;
+  font-family: "DM Sans", sans-serif;
+  color: #eef3f8;
+  background: #080e17;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button {
+  cursor: pointer;
+}
+button:focus-visible {
+  outline: 2px solid #5ae1cc;
+  outline-offset: 3px;
+}
+.shell {
+  min-height: 100vh;
+  display: flex;
+}
+.side {
+  width: 218px;
+  background: #0b131f;
+  border-right: 1px solid #213041;
+  padding: 31px 17px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font: italic 700 29px/1 "Barlow Condensed";
+  padding: 0 6px;
+}
+.brand > svg {
+  width: 39px;
+  height: 39px;
+  color: #70e1d6;
+  stroke-width: 1.55;
+}
+.brand em {
+  color: #70e1d6;
+}
+.brand small {
+  display: block;
+  font: 600 8px "DM Sans";
+  letter-spacing: 2.6px;
+  color: #8195a8;
+  margin-top: 5px;
+}
+.navlabel,
+.eyebrow {
+  font: 600 10px "DM Sans";
+  letter-spacing: 2px;
+  color: #7e91a4;
+}
+.navlabel {
+  margin: 47px 10px 12px;
+}
+.side nav button,
+.sideconfig {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  font-size: 13px;
+  text-align: left;
+  border-radius: 5px;
+  color: #a6b3c2;
+}
+.side button svg {
+  width: 17px;
+  height: 17px;
+}
+.side nav button[data-active="true"] {
+  background: #123134;
+  color: #70e8da;
+  box-shadow: inset 2px 0 #53decb;
+}
+.side button:hover,
+.recent button:hover {
+  background: #152635;
+}
+.rosterlabel {
+  border-top: 1px solid #233040;
+  padding-top: 26px;
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+.rosterlabel span {
+  letter-spacing: 1px;
+}
+.roster > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 17px 10px;
+}
+.roster img {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid #334455;
+}
+.roster b,
+.roster small {
+  display: block;
+  font-size: 13px;
+}
+.roster small {
+  font-size: 11px;
+  color: #95a7b9;
+}
+.sideconfig {
+  margin-top: auto;
+  border-top: 1px solid #263342;
+  border-radius: 0;
+}
+.main {
+  min-width: 0;
+  flex: 1;
+}
+.main > header {
+  height: 61px;
+  border-bottom: 1px solid #202e3e;
+  padding: 0 3.2%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #92a3b6;
+}
+.main > header span,
+.herometa,
+.herobtn,
+.refresh,
+.horizontal button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.main > header svg,
+.herometa svg,
+.herobtn svg,
+.horizontal button svg {
+  width: 15px;
+}
+.main > header strong {
+  color: #dce5ef;
+}
+.mode {
+  padding: 5px 10px;
+  border: 1px solid #334154;
+  border-radius: 20px;
+}
+.mode i {
+  background: #67d8c6;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+.workspace {
+  max-width: 1550px;
+  margin: auto;
+  padding: 25px 3.2% 55px;
+}
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #0f2030;
+  border: 1px solid #314055;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 29px;
+  min-height: 194px;
+}
+.heroart {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, #0c1928 3%, #0d1b2bed 23%, #0b172a22 76%),
+    url("/art/hero.webp") right 26% / cover;
+}
+.hero .eyebrow,
+.eyebrow {
+  color: #62dace;
+}
+.hero .eyebrow span {
+  display: inline-block;
+  background: currentColor;
+  width: 18px;
+  height: 2px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.hero h1 {
+  font: italic 700 clamp(38px, 4.7vw, 78px)/1 "Barlow Condensed";
+  margin: 12px 0 16px;
+}
+.herometa {
+  font-size: 12px;
+  color: #d0dbe7;
+}
+.herometa i {
+  height: 12px;
+  width: 1px;
+  background: #586578;
+  margin: 0 5px;
+}
+.herobtn,
+.refresh,
+.horizontal button {
+  font-size: 12px;
+  border: 1px solid #425164;
+  border-radius: 5px;
+  background: #101b28dd;
+  padding: 7px 12px;
+}
+.refresh {
+  margin-top: 12px;
+}
+.sectionheading {
+  margin: 24px 0 12px;
+}
+.sectionheading h2 {
+  font: 600 29px/1.2 "Barlow Condensed";
+  margin-top: 3px;
+}
+.metrics,
+.records {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13px;
+}
+.metric,
+.recent {
+  border: 1px solid #273444;
+  background: #101a27;
+  border-radius: 8px;
+}
+.metric {
+  padding: 15px 19px;
+  background: linear-gradient(115deg, #121f2d, #101824);
+}
+.metric > span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  color: #c3d0db;
+}
+.metric svg {
+  width: 17px;
+  color: var(--accent);
+}
+.metric b {
+  display: block;
+  font: 600 38px/1.1 "Barlow Condensed";
+  margin: 5px 0;
+}
+.metric small,
+.record small {
+  font-size: 11px;
+  color: #a6b6c8;
+}
+.gold {
+  color: #dfb46f;
+}
+.records {
+  grid-template-columns: repeat(3, 1fr);
+}
+.record {
+  border: 1px solid #354050;
+  border-radius: 8px;
+  min-height: 150px;
+  padding: 17px;
+  background-size: cover;
+  background-position: center 25%;
+  color: #e9c27f;
+}
+.record1 {
+  color: #c1b0fb;
+}
+.record2 {
+  color: #66daca;
+}
+.record > svg {
+  width: 19px;
+  height: 19px;
+}
+.record h3 {
+  font: italic 700 25px/1.15 "Barlow Condensed";
+  text-transform: uppercase;
+  margin: 9px 0 6px;
+  color: white;
+}
+.record b,
+.record small {
+  display: block;
+}
+.record b {
+  font-size: 13px;
+}
+.horizontal {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+.recent button,
+.teamrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 18px;
+  font-size: 12px;
+  color: #afbfce;
+  border-bottom: 1px solid #253242;
+}
+.recent p,
+.notice {
+  padding: 15px;
+}
+.notice {
+  background: #382a1b;
+  color: #f6cb90;
+}
+.won,
+.lost {
+  color: #70dfb8;
+  width: 65px;
+}
+.lost {
+  color: #ef8e99;
+}
+.faces {
+  display: flex;
+  gap: 4px;
+}
+.faces img {
+  width: 29px;
+  height: 29px;
+  border-radius: 4px;
+}
+.recent button > svg {
+  width: 15px;
+}
+.workspace > section:not(.hero) {
+  margin-top: 20px;
+}
+@media (max-width: 900px) {
+  .side {
+    width: 175px;
+    padding: 23px 10px;
+  }
+  .workspace {
+    padding: 18px;
+  }
+  .metric {
+    padding: 14px;
+  }
+  .hero {
+    padding: 19px;
+  }
+  .record {
+    padding: 12px;
+  }
+}
+@media (max-width: 700px) {
+  .shell {
+    display: block;
+  }
+  .side {
+    width: 100%;
+    padding: 12px;
+    border: 0;
+  }
+  .brand {
+    font-size: 22px;
+  }
+  .brand > svg {
+    width: 29px;
+  }
+  .side nav {
+    display: flex;
+    margin-top: 12px;
+  }
+  .side nav button {
+    justify-content: center;
+    flex: 1;
+    gap: 3px;
+    font-size: 10px;
+    padding: 8px 2px;
+    flex-direction: column;
+  }
+  .navlabel,
+  .roster,
+  .sideconfig {
+    display: none;
+  }
+  .main > header {
+    height: 40px;
+  }
+  .workspace {
+    padding: 12px;
+  }
+  .hero {
+    min-height: 160px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .records {
+    grid-template-columns: 1fr;
+  }
+  .record {
+    min-height: 110px;
+    background-position: center 29%;
+  }
+  .faces img {
+    width: 20px;
+    height: 20px;
+  }
+  .recent button {
+    padding: 10px 6px;
+  }
+  .teamrow {
+    flex-wrap: wrap;
+  }
+  .main > header,
+  .herobtn {
+    font-size: 11px;
+  }
+}
